@@ -223,7 +223,7 @@ bool oled_task_kb(void) {
     if (!oled_task_user())
         return false;
 
-    if (is_keyboard_left()) {
+    //if (is_keyboard_left()) {
         render_icon();
         oled_write_P(PSTR("     "), false);
         render_layer_status();
@@ -233,12 +233,12 @@ bool oled_task_kb(void) {
         render_touch_status();
         oled_write_P(PSTR("     "), false);
         render_audio_status();
-    }
-    else {
-        render_icon();
-        oled_write_P(PSTR("     "), false);
-        render_rgb_menu();
-    }
+    // }
+    // else {
+    //     render_icon();
+    //     oled_write_P(PSTR("     "), false);
+    //     render_rgb_menu();
+    // }
     return false;
 }
 
