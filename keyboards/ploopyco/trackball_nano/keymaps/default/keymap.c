@@ -29,3 +29,8 @@ void suspend_power_down_user(void) {
 void suspend_wakeup_init_user(void) {
     adns5050_init();
 }
+
+report_mouse_t pointing_device_task_user(report_mouse_t mouse_report) {
+    enable_drag_scroll(host_keyboard_led_state().scroll_lock);
+    return mouse_report;
+}

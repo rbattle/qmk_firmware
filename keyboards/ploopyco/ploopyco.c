@@ -132,6 +132,10 @@ void toggle_drag_scroll(void) {
     is_drag_scroll ^= 1;
 }
 
+void enable_drag_scroll(bool enable) {
+    is_drag_scroll = (enable) ? 1 : 0;
+}
+
 void cycle_dpi(void) {
     keyboard_config.dpi_config = (keyboard_config.dpi_config + 1) % DPI_OPTION_SIZE;
     eeconfig_update_kb(keyboard_config.raw);
